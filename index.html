@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>My portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Fontawesome CDN Link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+
+<body>
+  <!-- Move to up button -->
+  <div class="scroll-button">
+    <a href="#home"><i class="fas fa-arrow-up"></i></a>
+  </div>
+  <!-- navgaition menu -->
+  <nav>
+    <div class="navbar">
+      <div class="logo"><a href="#">Rabindra Rawal</a></div>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <div class="cancel-btn">
+          <i class="fas fa-times"></i>
+        </div>
+      </ul>
+    </div>
+    <div class="menu-btn">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Home Section Start -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <div class="text">
+        <div class="text-one" style="color: rgb(13, 13, 13)">Hello,</div>
+        <div class="typeJsWrapper">
+          <div class="container">
+            <h1 class="typeJsText" data-typetext="I'm Digital Marketing Executive"></h1>
+          </div>
+        </div>
+
+        <!-- <div class="text-three">UI/UX Designer</div> -->
+        <div class="text-four" style="color: rgb(0, 0, 0)">From India</div>
+      </div>
+      <div class="button">
+        <button onclick="openGmail()">Hire Me</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section Start -->
+  <section class="about" id="about">
+    <div class="content">
+      <div class="title"><span>About Me</span></div>
+      <div class="about-details">
+        <div class="left">
+          <img src="./images/Profile.jpeg" alt="No image" />
+        </div>
+        <div class="right">
+          <div class="topic">Digital Marketing Executive</div>
+          <p>
+            I am a Digital Marketing Executive skilled in SEO, social media marketing, keyword research, and email
+            marketing. I help businesses strengthen their digital presence through practical strategies and continuous
+            optimization.
+          </p>
+          <div class="button" onclick="downloadCV()">
+            <button>Download CV</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Projects Section Start -->
+  <section class="projects" id="projects">
+    <div class="content">
+      <div class="title"><span>My Projects</span></div>
+      <div class="projects-details">
+        <div class="project-box">
+          <video src="./images/Video.mp4" style="width: 100%; border-radius: 12px;" controls muted autoplay loop>
+        </div>
+        <div class="project-description">
+          <a href="https://rawalravindranath977-cyber.github.io/E-commerce-Project/" target="_blank"
+            rel="noopener noreferrer">E - Commerce Website</a>
+          <p>
+            Designed and developed an e-commerce website that showcases product listings in a clear and
+            user-friendly layout. The website displays product images, prices, and basic details, helping users
+            easily browse and understand available products. Focus was placed on clean design, smooth navigation,
+            and a better shopping experience.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- My Projects Section End -->
+
+  <!-- My Skill Section Start -->
+  <!-- Section Tag and Other Div will same where we need to put same CSS -->
+  <section class="skills" id="skills">
+    <div class="content">
+      <div class="title"><span>My Skills</span></div>
+      <div class="skills-details">
+        <div class="text">
+          <div class="topic">Skills Reflects My Knowledge</div>
+          <p></p>
+          <div class="experience">
+            <div class="num"></div>
+            <div class="exp">
+              <br />• New to the Field, Excited to Make an Impact as an
+              Fresher with relevant experience !
+            </div>
+          </div>
+        </div>
+        <div class="boxes">
+          <div class="box">
+            <div class="topic">Meta Business Suite</div>
+            <div class="per">95%</div>
+          </div>
+          <div class="box">
+            <div class="topic">Canva</div>
+            <div class="per">80%</div>
+          </div>
+          <div class="box">
+            <div class="topic">Google-Ads</div>
+            <div class="per">90%</div>
+          </div>
+          <div class="box">
+            <div class="topic">Social Media Marketing</div>
+            <div class="per">100%</div>
+          </div>
+          <div class="box">
+            <div class="topic">Email Marketing</div>
+            <div class="per">95%</div>
+          </div>
+          <div class="box">
+            <div class="topic">Html & Css</div>
+            <div class="per">80%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Services Section Start -->
+  <section class="services" id="services">
+    <div class="content">
+      <div class="title"><span>My Services</span></div>
+      <div class="boxes">
+        <div class="box">
+          <div class="icon">
+            <i class="fas fa-desktop"></i>
+          </div>
+          <div class="topic">Search Engine Optimizaton</div>
+          <p>
+            Boost your website's visibility and rank higher on search engines
+            with our expert SEO services. We optimize your content, improve
+            site structure, and use effective keywords to attract more organic
+            traffic. Grow your online presence and reach your target audience
+            effortlessly.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <div class="topic">Social Media Optimization</div>
+          <p>
+            Enhance your brand's presence on social media with our SMO
+            services. We create engaging content, manage your profiles, and
+            build a strong online community. Connect with your audience,
+            increase your followers, and boost your brand's visibility.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <div class="topic">Search Engine Marketing</div>
+          <p>
+            Maximize your online visibility and drive targeted traffic with
+            our SEM services. We create and manage effective paid search
+            campaigns on platforms like Google Ads to ensure your business
+            reaches the right audience. Boost your sales and grow your brand
+            with our expert strategies.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="fab fa-android"></i>
+          </div>
+          <div class="topic">Social Media Marketing</div>
+          <p>
+            Boost your brand's presence on social media with our SMM services.
+            We create and share engaging content, run targeted ad campaigns,
+            and manage your profiles to connect with your audience. Increase
+            your followers, drive traffic, and grow your brand online.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="fas fa-camera-retro"></i>
+          </div>
+          <div class="topic">Email Marketing</div>
+          <p>
+            Reach your customers directly with our email marketing services.
+            We design personalized email campaigns that engage your audience,
+            promote your products, and drive conversions. Boost your sales and
+            build strong customer relationships with our effective strategies.
+          </p>
+        </div>
+        <div class="box">
+          <div class="icon">
+            <i class="fas fa-tablet-alt"></i>
+          </div>
+          <div class="topic">Keyword Research</div>
+          <p>
+            I perform basic keyword research to understand what users are searching for on search engines and social
+            platforms. My focus is on finding relevant, searchable, and low-competition keywords that can help a website
+            or content rank better.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Me section Start -->
+  <section class="contact" id="contact">
+    <div class="content">
+      <div class="title"><span>Contact Me</span></div>
+      <div class="text">
+        <div class="topic">
+          Need Creative Solutions? Let's Make It Happen!
+        </div>
+        <p>
+          I help businesses improve their online presence using digital marketing skills such as SEO, social media
+          marketing, keyword research, and email marketing. My goal is to create effective strategies that attract the
+          right audience and support business growth.
+        </p>
+        <div class="button" onclick="openGmail()">
+          <button>Let's Chat</button>>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
